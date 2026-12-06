@@ -201,7 +201,6 @@ end)
 function UpdateUIMode()
   StyleActionBars()
   ApplyStaticUIMode()
-  SkinVigorBar()
   SkinObjectiveTracker()
   UpdateTimers()
 end
