@@ -315,7 +315,8 @@
         "COMBATLOG_OBJECT_CONTROL_PLAYER",
         "AnchorUtil",
         "CreateFramePool",
-        "CurveConstants"
+        "CurveConstants",
+        "IsUsableAction"
     ],
     "Lua.diagnostics.disable": [
         "cast-local-type",

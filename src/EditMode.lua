@@ -34,16 +34,16 @@ OnPlayerLogin(function()
     end
   end)
 
-  hooksecurefunc(QueueStatusButton, "UpdatePosition", function()
-    if C_AddOns.IsAddOnLoaded("EditModeExpanded") then return end
+  -- hooksecurefunc(QueueStatusButton, "UpdatePosition", function()
+  --   if C_AddOns.IsAddOnLoaded("EditModeExpanded") then return end
 
-    local layout = GetDBLayout()
+  --   local layout = GetDBLayout()
 
-    QueueStatusButton:SetParent(UIParent)
-    QueueStatusButton:SetFrameLevel(1)
-    QueueStatusButton:ClearAllPoints()
-    QueueStatusButton:SetPoint(layout.queueicon.point, UIParent, layout.queueicon.point, layout.queueicon.x, layout.queueicon.y)
-  end)
+  --   QueueStatusButton:SetParent(UIParent)
+  --   QueueStatusButton:SetFrameLevel(1)
+  --   QueueStatusButton:ClearAllPoints()
+  --   QueueStatusButton:SetPoint(layout.queueicon.point, UIParent, layout.queueicon.point, layout.queueicon.x, layout.queueicon.y)
+  -- end)
 
   ---@param point string
   ---@param x number
