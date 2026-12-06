@@ -295,8 +295,12 @@ function HookCastbarOnEvent(frame)
 
     if EUIDB.nameplateHideFriendlyCastbars and unitInfo.isFriend then
       castBar:Hide()
+      frame.CastBarsContainer:Hide()
       return
     end
+
+    castBar:Show()
+    frame.CastBarsContainer:Show()
 
     if EUIDB.nameplateHideCastText then
       castBar.Text:Hide()
