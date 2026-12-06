@@ -316,7 +316,9 @@
         "AnchorUtil",
         "CreateFramePool",
         "CurveConstants",
-        "IsUsableAction"
+        "IsUsableAction",
+        "IsActionInRange",
+        "HasAction"
     ],
     "Lua.diagnostics.disable": [
         "cast-local-type",
