@@ -114,15 +114,6 @@ function(_, event, ...)
     if np and np.npcIcon then
       np.npcIcon:Hide()
     end
-  elseif event == "COMBAT_LOG_EVENT_UNFILTERED" then
-    local _, subevent, _, _, _, _, _, destGUID = CombatLogGetCurrentEventInfo()
-
-    if subevent == "SPELL_SUMMON" then
-      local npcID = GetNPCIDFromGUID(destGUID)
-      if npcID and npcIDs[npcID] then
-        npcStartTimes[destGUID] = GetTime()
-      end
-    end
   end
 end)
 
