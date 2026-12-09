@@ -1,49 +1,49 @@
 OnPlayerLogin(function()
   local LEM = LibStub('LibEditMode')
 
-  -- local inQueue = false
+  local inQueue = false
 
-  -- -- Queue Status Icon
-  -- ---@param point string
-  -- ---@param x number
-  -- ---@param y number
-  -- local function queueIconPos(_, _, point, x, y)
-  --   local layout = GetDBLayout()
+  -- Queue Status Icon
+  ---@param point string
+  ---@param x number
+  ---@param y number
+  local function queueIconPos(_, _, point, x, y)
+    local layout = GetDBLayout()
 
-  --   layout.queueicon.point = point
-  --   layout.queueicon.x = x
-  --   layout.queueicon.y = y
+    layout.queueicon.point = point
+    layout.queueicon.x = x
+    layout.queueicon.y = y
 
-  --   SaveDBLayout(layout)
-  -- end
+    SaveDBLayout(layout)
+  end
 
-  -- LEM:AddFrame(QueueStatusButton, queueIconPos)
+  LEM:AddFrame(QueueStatusButton, queueIconPos)
 
-  -- LEM:RegisterCallback('enter', function()
-  --   if QueueStatusButton:IsVisible() then
-  --     inQueue = true
-  --   else
-  --     inQueue = false
-  --   end
-  --   QueueStatusButton:Show()
-  -- end)
+  LEM:RegisterCallback('enter', function()
+    if QueueStatusButton:IsVisible() then
+      inQueue = true
+    else
+      inQueue = false
+    end
+    QueueStatusButton:Show()
+  end)
 
-  -- LEM:RegisterCallback('exit', function()
-  --   if not inQueue then
-  --     QueueStatusButton:Hide()
-  --   end
-  -- end)
+  LEM:RegisterCallback('exit', function()
+    if not inQueue then
+      QueueStatusButton:Hide()
+    end
+  end)
 
-  -- hooksecurefunc(QueueStatusButton, "UpdatePosition", function()
-  --   if C_AddOns.IsAddOnLoaded("EditModeExpanded") then return end
+  hooksecurefunc(QueueStatusButton, "UpdateDefaultAnchor", function()
+    if C_AddOns.IsAddOnLoaded("EditModeExpanded") then return end
 
-  --   local layout = GetDBLayout()
+    local layout = GetDBLayout()
 
-  --   QueueStatusButton:SetParent(UIParent)
-  --   QueueStatusButton:SetFrameLevel(1)
-  --   QueueStatusButton:ClearAllPoints()
-  --   QueueStatusButton:SetPoint(layout.queueicon.point, UIParent, layout.queueicon.point, layout.queueicon.x, layout.queueicon.y)
-  -- end)
+    QueueStatusButton:SetParent(UIParent)
+    QueueStatusButton:SetFrameLevel(1)
+    QueueStatusButton:ClearAllPoints()
+    QueueStatusButton:SetPoint(layout.queueicon.point, UIParent, layout.queueicon.point, layout.queueicon.x, layout.queueicon.y)
+  end)
 
   ---@param point string
   ---@param x number
